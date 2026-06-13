@@ -16,5 +16,21 @@ namespace OSBTCareerPathAdvisor
         {
             InitializeComponent();
         }
+
+        private void btnStartQuiz_Click(object sender, EventArgs e)
+        {
+            using (StudentInfoForm studentInfoForm = new StudentInfoForm())
+            {
+                studentInfoForm.ShowDialog(this);
+            }
+        }
+
+        private void btnViewHistory_Click(object sender, EventArgs e)
+        {
+            using (HistoryForm historyForm = new HistoryForm())
+            {
+                historyForm.ShowDialog(this);
+            }
+        }
     }
 }

@@ -27,3 +27,14 @@ Only add InsertStudent, InsertQuizResult, and GetQuizHistory for MVP.
 
 Reason:
 The app is not a full CRUD system. The core flow is student → quiz → result → history.
+
+## UI Language
+
+Decision:
+The desktop app UI will use French.
+
+Reason:
+The application is intended for OSBT students and orientation staff, and French is more suitable for the school context and francophone students.
+
+Portfolio note:
+The GitHub README and presentation can remain in English to make the project more attractive internationally.
